@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac93eb17cca84da4b9d650efe8230945, type: 3}
+  m_Name: RedShip
+  m_EditorClassIdentifier: Assembly-CSharp::ShipData
+  health: 10
+  skillNormal: {fileID: 11400000, guid: a35201e2739796d4f97caa7e41da4286, type: 2}
+  skillUpgrade: {fileID: 11400000, guid: 1b256a2b3dd98fb4992d55d8e0911b0f, type: 2}
+  skillUltimate: {fileID: 11400000, guid: f4a64fb5515feb341bdd6155216aa0a7, type: 2}
+  destroyedEffect: {fileID: 5118147265353146204, guid: eca6e5f44dd36274a9343b0dd98f7b55, type: 3}
+  Icon: {fileID: 21300000, guid: 7d1f8629b10108b4f8aa4e2c3f543df7, type: 3}
+  scale: {x: 0.4, y: 0.4}
+  shipSprite:
+  - {fileID: 21300000, guid: 0cd689117804c8b4582f9b7058b922e5, type: 3}
+  - {fileID: 21300000, guid: 697eda91d95b5ee49b85ac82d4d244be, type: 3}
+  - {fileID: 21300000, guid: e07a3662f2197864c824181c068e8f11, type: 3}
+  - {fileID: 21300000, guid: 697eda91d95b5ee49b85ac82d4d244be, type: 3}
+  animationSpeed: 0.05

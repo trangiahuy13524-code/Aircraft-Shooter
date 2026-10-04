@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac93eb17cca84da4b9d650efe8230945, type: 3}
+  m_Name: PurpleShip
+  m_EditorClassIdentifier: Assembly-CSharp::ShipData
+  health: 10
+  skillNormal: {fileID: 11400000, guid: 817f78792139ac54482b2a74a7158165, type: 2}
+  skillUpgrade: {fileID: 11400000, guid: 817f78792139ac54482b2a74a7158165, type: 2}
+  skillUltimate: {fileID: 11400000, guid: e78097f1aa9e96642bbee9159ff0ebe4, type: 2}
+  destroyedEffect: {fileID: 5118147265353146204, guid: eca6e5f44dd36274a9343b0dd98f7b55, type: 3}
+  Icon: {fileID: 21300000, guid: 9652b89242c0cad428e1ec76cee327a6, type: 3}
+  scale: {x: 0.4, y: 0.4}
+  shipSprite:
+  - {fileID: 21300000, guid: 146b68b303b863344801b818fa9981b9, type: 3}
+  - {fileID: 21300000, guid: 200a71fb9b40510408e1e358d03b6d43, type: 3}
+  - {fileID: 21300000, guid: 285709ec5dd92944ba863f69d2460f66, type: 3}
+  - {fileID: 21300000, guid: 200a71fb9b40510408e1e358d03b6d43, type: 3}
+  animationSpeed: 0.05

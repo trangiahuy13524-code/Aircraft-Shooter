@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac93eb17cca84da4b9d650efe8230945, type: 3}
+  m_Name: GreenShip
+  m_EditorClassIdentifier: Assembly-CSharp::ShipData
+  health: 10
+  skillNormal: {fileID: 11400000, guid: 07e7c7da7f6193d42a5bcc2cd5c22796, type: 2}
+  skillUpgrade: {fileID: 11400000, guid: 04899f721f614774eb36095538eaea5d, type: 2}
+  skillUltimate: {fileID: 11400000, guid: 66dad000a2c97814caded164c657d75c, type: 2}
+  destroyedEffect: {fileID: 5118147265353146204, guid: eca6e5f44dd36274a9343b0dd98f7b55, type: 3}
+  Icon: {fileID: 21300000, guid: b597c6b9fc794ba47904b50e69df41df, type: 3}
+  scale: {x: 0.4, y: 0.4}
+  shipSprite:
+  - {fileID: 21300000, guid: 07cbb086501088e45ac33745d135b08b, type: 3}
+  - {fileID: 21300000, guid: 679c9a69b87666e4eace01fc2f692c4c, type: 3}
+  - {fileID: 21300000, guid: 26ec2e0b073413c4ab294877fe3ce120, type: 3}
+  - {fileID: 21300000, guid: 679c9a69b87666e4eace01fc2f692c4c, type: 3}
+  animationSpeed: 0.05

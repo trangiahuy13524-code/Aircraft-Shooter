@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39787a5b10e8e6a46b590438e3c65246, type: 3}
+  m_Name: Energy Shield Green
+  m_EditorClassIdentifier: Assembly-CSharp::BulletData
+  cooldown: 5
+  Icon: {fileID: 2389193319765324094, guid: c69163682a8a2f349adb84aa56a1b091, type: 3}
+  skillPrefab: {fileID: 6446656675058233466, guid: d12f8d42eddc0bf4db69e00fcaa223ac, type: 3}

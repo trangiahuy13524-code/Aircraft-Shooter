@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 39787a5b10e8e6a46b590438e3c65246, type: 3}
   m_Name: bullet yellow fission
   m_EditorClassIdentifier: Assembly-CSharp::BulletData
-  cooldown: 1
+  cooldown: 2
   Icon: {fileID: 21300000, guid: e50032cd1b465554cb869f82738c2657, type: 3}
   skillPrefab: {fileID: 3971609380404073258, guid: e663429b9ffea6a428478a2ccfac0d2c, type: 3}

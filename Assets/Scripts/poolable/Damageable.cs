@@ -59,9 +59,9 @@ public class Damageable : Timeoutable, Idamageable
         {
             damage = impactor.health;
         }
-        impactor.MakeDamage(damage);
+        impactor.MakeDamage(damage, false);
         impactor.skipImpact++;
-        MakeDamage(damage);
+        MakeDamage(damage, false);
     }
 
     public int health { get; set; }
@@ -71,9 +71,9 @@ public class Damageable : Timeoutable, Idamageable
     public bool InPool { get{ return inPool; } set {} }
     public int invincible { get; set; } = 0;
     public Transform transformRef => transform;
-    public void MakeDamage(int damage)
+    public void MakeDamage(int damage, bool skipInv)
     {
-        if (invincible > 0)
+        if (invincible > 0 && !skipInv)
             return;
         OnImpact(damage);
         if (health <= 0)

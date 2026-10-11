@@ -6,6 +6,7 @@ public class Bullet : Damageable
 {
     [Header("Bullet")]
     public Effect impactEffect;
+    public Effect deadEffect;
     const int orderLayer = 4;
     [Min(0.1f)] public float speed = 1f;
     public Rigidbody2D cachedRigidbody;
@@ -27,9 +28,15 @@ public class Bullet : Damageable
         cachedRigidbody.linearVelocity = direction * speed;
     }
 
+    public override void OnImpact(int damage)
+    {
+        base.OnImpact(damage);
+        if (impactEffect) ObjectPool.Instance.Spawn(impactEffect, transform.position, Quaternion.identity, objectTag, orgShip);
+    }
+
     public override void OnDead(int damage)
     {
-        if (impactEffect) ObjectPool.Instance.Spawn(impactEffect, transform.position, Quaternion.identity, objectTag, orgShip);
+        if (deadEffect) ObjectPool.Instance.Spawn(deadEffect, transform.position, Quaternion.identity, objectTag, orgShip);
     }
 
     public override void PrepareForSpawn()

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac93eb17cca84da4b9d650efe8230945, type: 3}
+  m_Name: WhatTheHell
+  m_EditorClassIdentifier: Assembly-CSharp::ShipData
+  health: 3
+  skillNormal: {fileID: 11400000, guid: 8608e64637ced8e4a92caf38470f3a4d, type: 2}
+  skillUpgrade: {fileID: 0}
+  skillUltimate: {fileID: 0}
+  destroyedEffect: {fileID: 5118147265353146204, guid: eca6e5f44dd36274a9343b0dd98f7b55, type: 3}
+  Icon: {fileID: 21300000, guid: ccda9944d7f19d94fbd2c16e39d485af, type: 3}
+  scale: {x: 0.2, y: 0.2}
+  shipSprite:
+  - {fileID: 21300000, guid: ccda9944d7f19d94fbd2c16e39d485af, type: 3}
+  animationSpeed: 0.1

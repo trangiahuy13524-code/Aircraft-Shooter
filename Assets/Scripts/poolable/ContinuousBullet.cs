@@ -20,9 +20,9 @@ public class ContinuousBullet : Timeoutable
         if (inPool) return;
 
         if (bulletToSpawn == null ||
-            positions == null ||
             positions.Length == 0 ||
-            spawnedCount >= spawnNumber)
+            spawnedCount >= spawnNumber ||
+            orgShip == null)
         {
             ReturnToPool();
             return;
@@ -57,7 +57,7 @@ public class ContinuousBullet : Timeoutable
         Bullet bullet = ObjectPool.Instance.Spawn(
             bulletToSpawn,
             tfPos.position,
-            Quaternion.identity,
+            tfPos.rotation,
             objectTag,
             orgShip
         );

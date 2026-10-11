@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ShipData
   health: 10
   skillNormal: {fileID: 11400000, guid: 817f78792139ac54482b2a74a7158165, type: 2}
-  skillUpgrade: {fileID: 11400000, guid: 817f78792139ac54482b2a74a7158165, type: 2}
+  skillUpgrade: {fileID: 11400000, guid: 6527f2225fb1dc74791082d963b22b60, type: 2}
   skillUltimate: {fileID: 11400000, guid: e78097f1aa9e96642bbee9159ff0ebe4, type: 2}
   destroyedEffect: {fileID: 5118147265353146204, guid: eca6e5f44dd36274a9343b0dd98f7b55, type: 3}
   Icon: {fileID: 21300000, guid: 9652b89242c0cad428e1ec76cee327a6, type: 3}

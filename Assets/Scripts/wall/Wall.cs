@@ -8,7 +8,7 @@ public class Wall : MonoBehaviour, Idamageable
     public bool isWall => true;
     public int invincible { get => throw new System.NotImplementedException(); set => throw new System.NotImplementedException(); }
     public bool InPool { get => throw new System.NotImplementedException(); set => throw new System.NotImplementedException(); }
-    public void MakeDamage(int damage)
+    public void MakeDamage(int damage, bool skipInv)
     {
         throw new System.NotImplementedException();
     }

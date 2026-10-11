@@ -1893,6 +1893,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 492932244e840dc4180c047574c7dad9, type: 2}
   - {fileID: 11400000, guid: d7e18b230a08ada4488bc0afd4797387, type: 2}
   - {fileID: 11400000, guid: 7f1214e5b23550a4ea9bbb6232c8fb67, type: 2}
+  - {fileID: 11400000, guid: c818fefb150fe904697c1a50d39ee2c7, type: 2}
   shipPlayerPrefab: {fileID: 291260630083732027, guid: 757d71c8ca9f6c643820107c99a4d3c2, type: 3}
   shipEnemyPrefab: {fileID: -8184652804237907036, guid: 4388177ee1079be41b074f4ff8bef084, type: 3}
   Ships: {fileID: 2065527190}
@@ -2348,6 +2349,68 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.4, y: 10}
   m_EdgeRadius: 0
+--- !u!1 &743749542
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 743749544}
+  - component: {fileID: 743749543}
+  m_Layer: 0
+  m_Name: Game Music
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &743749543
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 743749542}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e123511b8d5e84846bd6fa5eab3745bc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameMusic
+  gameplay: 1
+  space: {fileID: 623286913}
+  pauseMenu: {fileID: 446224677}
+  tracks:
+  - {fileID: 8300000, guid: 2c275c20e53c54040aae33052b263c79, type: 3}
+  - {fileID: 8300000, guid: 48df7bf2ed6a09f4aa5427c1dbbe11f1, type: 3}
+  - {fileID: 8300000, guid: 37eadcf68bfcfee4ebd4a237080636bc, type: 3}
+  - {fileID: 8300000, guid: b22feb903293b3e4fb473280677cf965, type: 3}
+  - {fileID: 8300000, guid: 4b91fc21fe7079843898130cfe6ee045, type: 3}
+  - {fileID: 8300000, guid: 85e6e4d427ecbba4b9b267a337fd4418, type: 3}
+  - {fileID: 8300000, guid: d7894403e49260740b8501052f29ef8c, type: 3}
+  - {fileID: 8300000, guid: b4303aecbce760d44adce3bd392c24fb, type: 3}
+  intro: {fileID: 8300000, guid: 92edd5d3a7c8f9949b3632c84ad92481, type: 3}
+  final: {fileID: 8300000, guid: 1d5e45cc993a8144c82f564754feb0da, type: 3}
+  victory: {fileID: 8300000, guid: 32e1ef1711afee645a2fe16e90c4a763, type: 3}
+  defeat: {fileID: 8300000, guid: 3d1515a881c055c46b9ba8a8fcb67476, type: 3}
+  finalWave: 5
+  volume: 0.5
+--- !u!4 &743749544
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 743749542}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &789276506
 GameObject:
   m_ObjectHideFlags: 0
@@ -6326,3 +6389,4 @@ SceneRoots:
   - {fileID: 1754719785}
   - {fileID: 2065527190}
   - {fileID: 337429915}
+  - {fileID: 743749544}

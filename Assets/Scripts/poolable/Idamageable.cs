@@ -10,5 +10,5 @@ public interface Idamageable
     public bool InPool { get; set; }
     public int invincible { get; set; }
     public Transform transformRef => null;
-    public abstract void MakeDamage(int damage);
+    public abstract void MakeDamage(int damage, bool skipInvincible);
 }

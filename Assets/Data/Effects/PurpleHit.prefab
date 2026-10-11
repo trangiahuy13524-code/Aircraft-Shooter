@@ -45,6 +45,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1519f5946b24571469d7196d02743cf7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Effect
+  Prefab: {fileID: 0}
+  orgShip: {fileID: 0}
+  inPool: 0
   animatedSprites:
   - {fileID: 21300000, guid: 0c929d4909738f84391dd2e023cafafb, type: 3}
   - {fileID: 21300000, guid: ea18cdda3ee612d49a15adc04dde0c4a, type: 3}

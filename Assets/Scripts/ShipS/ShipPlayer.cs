@@ -16,10 +16,10 @@ public class ShipPlayer : Ship
         this.session = session;
     }
 
-    public override void MakeDamage(int damage)
+    public override void MakeDamage(int damage, bool skipInv)
     {
         if (session.IsRunning)
-            base.MakeDamage(damage);
+            base.MakeDamage(damage, skipInv);
     }
     
 

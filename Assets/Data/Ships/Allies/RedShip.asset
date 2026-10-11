@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ac93eb17cca84da4b9d650efe8230945, type: 3}
   m_Name: RedShip
   m_EditorClassIdentifier: Assembly-CSharp::ShipData
-  health: 10
+  health: 12
   skillNormal: {fileID: 11400000, guid: a35201e2739796d4f97caa7e41da4286, type: 2}
   skillUpgrade: {fileID: 11400000, guid: 1b256a2b3dd98fb4992d55d8e0911b0f, type: 2}
-  skillUltimate: {fileID: 11400000, guid: f4a64fb5515feb341bdd6155216aa0a7, type: 2}
+  skillUltimate: {fileID: 11400000, guid: b453e227447c2f240b618fb9d0d999c2, type: 2}
   destroyedEffect: {fileID: 5118147265353146204, guid: eca6e5f44dd36274a9343b0dd98f7b55, type: 3}
   Icon: {fileID: 21300000, guid: 7d1f8629b10108b4f8aa4e2c3f543df7, type: 3}
   scale: {x: 0.4, y: 0.4}

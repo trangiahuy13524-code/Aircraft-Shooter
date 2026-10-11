@@ -61,6 +61,7 @@ public class Space : MonoBehaviour
 
         for (int waveIndex = 0; waveIndex < level.childCount; waveIndex++)
         {
+            Session.StartWave(waveIndex + 1);
             Transform wave = level.GetChild(waveIndex);
 
             for (int spawnIndex = 0; spawnIndex < wave.childCount; spawnIndex++)

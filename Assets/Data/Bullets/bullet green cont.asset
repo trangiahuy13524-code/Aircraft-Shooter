@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 39787a5b10e8e6a46b590438e3c65246, type: 3}
   m_Name: bullet green cont
   m_EditorClassIdentifier: Assembly-CSharp::BulletData
-  cooldown: 5
+  cooldown: 4
   Icon: {fileID: 21300000, guid: 7369c77ca82b9254d96ec89e45eab6e5, type: 3}
   skillPrefab: {fileID: -3619253641339728408, guid: 38c92f21fb61ff843a26d1a098d19331, type: 3}

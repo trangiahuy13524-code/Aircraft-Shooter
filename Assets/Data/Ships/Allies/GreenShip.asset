@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: GreenShip
   m_EditorClassIdentifier: Assembly-CSharp::ShipData
   health: 10
-  skillNormal: {fileID: 11400000, guid: 07e7c7da7f6193d42a5bcc2cd5c22796, type: 2}
+  skillNormal: {fileID: 11400000, guid: d124c207c7b436341bbc99b0b91d568d, type: 2}
   skillUpgrade: {fileID: 11400000, guid: 04899f721f614774eb36095538eaea5d, type: 2}
   skillUltimate: {fileID: 11400000, guid: 66dad000a2c97814caded164c657d75c, type: 2}
   destroyedEffect: {fileID: 5118147265353146204, guid: eca6e5f44dd36274a9343b0dd98f7b55, type: 3}

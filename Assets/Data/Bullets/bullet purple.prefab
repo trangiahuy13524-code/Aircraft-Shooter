@@ -47,11 +47,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 43175292b6ebcda44a764d1919f7e2fa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Bullet
+  Prefab: {fileID: 0}
+  orgShip: {fileID: 0}
+  inPool: 0
   duration: 10
   useTimeout: 0
   timer: 0
   maxHP: 1
-  impactEffect: {fileID: 5118147265353146204, guid: 68a65af2aa5a0284bb9dec5ca64835b2, type: 3}
+  impactEffect: {fileID: 0}
+  deadEffect: {fileID: 5118147265353146204, guid: 68a65af2aa5a0284bb9dec5ca64835b2, type: 3}
   speed: 7
   cachedRigidbody: {fileID: 6127727303455774871}
   spriteRenderer: {fileID: 8400289504967132296}

@@ -53,8 +53,9 @@ MonoBehaviour:
   duration: 1.1
   useTimeout: 1
   timer: 0
-  maxHP: 1
-  impactEffect: {fileID: 5118147265353146204, guid: 48660d45c5ebee544a5123861580b883, type: 3}
+  maxHP: 3
+  impactEffect: {fileID: 0}
+  deadEffect: {fileID: 5118147265353146204, guid: 48660d45c5ebee544a5123861580b883, type: 3}
   speed: 6
   cachedRigidbody: {fileID: 6127727303455774871}
   spriteRenderer: {fileID: 8400289504967132296}

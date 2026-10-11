@@ -85,6 +85,6 @@ public class ExplosionDamage
         if (impactor.health <= 0 || impactor.InPool)
             return;
 
-        impactor.MakeDamage(explosionDamage);
+        impactor.MakeDamage(explosionDamage, false);
     }
 }

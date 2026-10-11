@@ -133,13 +133,15 @@ public class Ship : MonoBehaviour, Idamageable
         {
             damage = impactor.health;
         }
-        impactor.MakeDamage(damage);
+        impactor.MakeDamage(damage, false);
         impactor.skipImpact++;
-        MakeDamage(damage);
+        MakeDamage(damage, false);
     }
-    public virtual void MakeDamage(int damage)
+    public virtual void MakeDamage(int damage, bool skipInv)
     {
-        if (isDestroyed || invincible > 0)
+        if (isDestroyed)
+            return;
+        if (invincible > 0 & !skipInv)
             return;
 
         health -= damage;

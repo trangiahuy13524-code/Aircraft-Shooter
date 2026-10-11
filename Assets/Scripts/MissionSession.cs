@@ -4,6 +4,12 @@ using UnityEngine;
 public sealed class MissionSession
 {
     public event Action<bool> Completed = delegate { };
+    public event Action<int> WaveStarted = delegate { };
+
+    public void StartWave(int wave)
+    {
+        WaveStarted(wave);
+    }
 
     public ShipData Ship { get; private set; }
     public int Health { get; private set; }

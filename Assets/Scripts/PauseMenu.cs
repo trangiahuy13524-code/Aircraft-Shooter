@@ -4,6 +4,7 @@ using UnityEngine.UI;
 
 public sealed class PauseMenu : MonoBehaviour
 {
+    public event System.Action<bool> PauseChanged = delegate { };
     [SerializeField] private GameObject panel;
     [SerializeField] private Button pauseButton;
     [SerializeField] private Button resumeButton;
@@ -63,6 +64,7 @@ public sealed class PauseMenu : MonoBehaviour
     private void Pause()
     {
         actions.Pause();
+        PauseChanged(true);
         panel.SetActive(true);
         pauseButton.gameObject.SetActive(false);
         resumeButton.Select();
@@ -72,6 +74,7 @@ public sealed class PauseMenu : MonoBehaviour
     {
         actions.Resume();
         panel.SetActive(false);
+        PauseChanged(false);
         pauseButton.gameObject.SetActive(true);
         pauseButton.Select();
     }

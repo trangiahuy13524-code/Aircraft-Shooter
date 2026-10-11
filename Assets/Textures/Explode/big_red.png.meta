@@ -1,0 +1,633 @@
+fileFormatVersion: 2
+guid: ba1c87a95a7d064478919a32c3512582
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6297205884141137484
+    second: big_red_0
+  - first:
+      213: -6344383466004809501
+    second: big_red_1
+  - first:
+      213: -3355883371225058687
+    second: big_red_2
+  - first:
+      213: 2308277900023229409
+    second: big_red_3
+  - first:
+      213: -2335117169230164757
+    second: big_red_4
+  - first:
+      213: -16563874044733742
+    second: big_red_5
+  - first:
+      213: -1205479801810438571
+    second: big_red_6
+  - first:
+      213: -7717507544077585113
+    second: big_red_7
+  - first:
+      213: 3039304299123886544
+    second: big_red_8
+  - first:
+      213: -5262115968969035145
+    second: big_red_9
+  - first:
+      213: 7605096660121470136
+    second: big_red_10
+  - first:
+      213: -4238286174079832318
+    second: big_red_11
+  - first:
+      213: 3856802551160257315
+    second: big_red_12
+  - first:
+      213: -7223878462377381802
+    second: big_red_13
+  - first:
+      213: -3926433457316575788
+    second: big_red_14
+  - first:
+      213: -1644527941355004415
+    second: big_red_15
+  - first:
+      213: -6246058809656971151
+    second: big_red_16
+  - first:
+      213: 5093146452697770754
+    second: big_red_17
+  - first:
+      213: 7144044271032519693
+    second: big_red_18
+  - first:
+      213: 7731313821745283629
+    second: big_red_19
+  - first:
+      213: -3349543538438092512
+    second: big_red_20
+  - first:
+      213: -1475336090691973085
+    second: big_red_21
+  - first:
+      213: 2256022069755383332
+    second: big_red_22
+  - first:
+      213: -325312902974028136
+    second: big_red_23
+  - first:
+      213: -1570699360078997922
+    second: big_red_24
+  - first:
+      213: -7475822818440937363
+    second: big_red_25
+  - first:
+      213: 2094718324185053849
+    second: big_red_26
+  - first:
+      213: 526277222617868972
+    second: big_red_27
+  - first:
+      213: 1604967706813310307
+    second: big_red_28
+  - first:
+      213: 2828056455415443316
+    second: big_red_29
+  - first:
+      213: 4785156453959312472
+    second: big_red_30
+  - first:
+      213: -3981346932986008328
+    second: big_red_31
+  - first:
+      213: -1929608888796508733
+    second: big_red_32
+  - first:
+      213: 6483255310902757792
+    second: big_red_33
+  - first:
+      213: -2133297866148794278
+    second: big_red_34
+  - first:
+      213: -2066075909080045657
+    second: big_red_35
+  - first:
+      213: -1720193536232271952
+    second: big_red_36
+  - first:
+      213: 5530521116134101504
+    second: big_red_37
+  - first:
+      213: -5387838882073731570
+    second: big_red_38
+  - first:
+      213: 1958423866775632863
+    second: big_red_39
+  - first:
+      213: 6756382508169665656
+    second: big_red_40
+  - first:
+      213: 2114219845849010878
+    second: big_red_41
+  - first:
+      213: -4550714829015506456
+    second: big_red_42
+  - first:
+      213: 8716361560695674606
+    second: big_red_43
+  - first:
+      213: -5636177862419114677
+    second: big_red_44
+  - first:
+      213: -7688849594711243586
+    second: big_red_45
+  - first:
+      213: 1486766722662139815
+    second: big_red_46
+  - first:
+      213: -8363963416078427200
+    second: big_red_47
+  - first:
+      213: 8299876182562831175
+    second: big_red_48
+  - first:
+      213: -3655650976532202470
+    second: big_red_49
+  - first:
+      213: 8353675780916140950
+    second: big_red_50
+  - first:
+      213: -1997996043164636341
+    second: big_red_51
+  - first:
+      213: 210315649709010217
+    second: big_red_52
+  - first:
+      213: -2178404489449764797
+    second: big_red_53
+  - first:
+      213: 3341991314913890164
+    second: big_red_54
+  - first:
+      213: -6001223761943711900
+    second: big_red_55
+  - first:
+      213: 4011723933359962746
+    second: big_red_56
+  - first:
+      213: -324411560573006236
+    second: big_red_57
+  - first:
+      213: -8645130572430548369
+    second: big_red_58
+  - first:
+      213: -9151270722301639337
+    second: big_red_59
+  - first:
+      213: 683384005732166596
+    second: big_red_60
+  - first:
+      213: 2720657047197958425
+    second: big_red_61
+  - first:
+      213: 9114918618591476412
+    second: big_red_62
+  - first:
+      213: 3911891025427973408
+    second: big_red_63
+  - first:
+      213: 5989844964566241676
+    second: big_red_64
+  - first:
+      213: -5889329070526097974
+    second: big_red_65
+  - first:
+      213: -2481166856324998440
+    second: big_red_66
+  - first:
+      213: -7030639650363745717
+    second: big_red_67
+  - first:
+      213: -6846713350997267526
+    second: big_red_68
+  - first:
+      213: -8095233595976723987
+    second: big_red_69
+  - first:
+      213: -5746857018486069722
+    second: big_red_70
+  - first:
+      213: -145407580375349284
+    second: big_red_71
+  - first:
+      213: -4195621387253562465
+    second: big_red_72
+  - first:
+      213: -9080388182486887787
+    second: big_red_73
+  - first:
+      213: -8528019143677801276
+    second: big_red_74
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: big_red_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 100
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b19446cc94db98a0800000000000000
+      internalID: -6297205884141137484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: big_red_1
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 0
+        width: 100
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e8fbe50ad834f7a0800000000000000
+      internalID: -6344383466004809501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: big_red_2
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 0
+        width: 100
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1827d76aad18d61d0800000000000000
+      internalID: -3355883371225058687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: big_red_3
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 0
+        width: 100
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ebe4c13586a80020800000000000000
+      internalID: 2308277900023229409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: big_red_4
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 100
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: becce1b7e4ff79fd0800000000000000
+      internalID: -2335117169230164757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: big_red_5
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 0
+        width: 100
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d6957b8e3725cff0800000000000000
+      internalID: -16563874044733742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: big_red_6
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 0
+        width: 100
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5563e25d186454fe0800000000000000
+      internalID: -1205479801810438571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: big_red_7
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 0
+        width: 100
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 725bbdb17c7e5e490800000000000000
+      internalID: -7717507544077585113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: big_red_8
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 0
+        width: 100
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d9c8993827cd2a20800000000000000
+      internalID: 3039304299123886544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: big_red_9
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 0
+        width: 100
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 772b0b6f76539f6b0800000000000000
+      internalID: -5262115968969035145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: big_red_10
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 0
+        width: 100
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b4cc0d6e1bba8960800000000000000
+      internalID: 7605096660121470136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: big_red_11
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 0
+        width: 100
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20fa5891e259e25c0800000000000000
+      internalID: -4238286174079832318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 70910d7cd8c447c43b9fa06d27f78bc1
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":12.0,"y":1.0},"gridSpriteSize":{"x":100.0,"y":100.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      big_red_0: -6297205884141137484
+      big_red_1: -6344383466004809501
+      big_red_10: 7605096660121470136
+      big_red_11: -4238286174079832318
+      big_red_2: -3355883371225058687
+      big_red_3: 2308277900023229409
+      big_red_4: -2335117169230164757
+      big_red_5: -16563874044733742
+      big_red_6: -1205479801810438571
+      big_red_7: -7717507544077585113
+      big_red_8: 3039304299123886544
+      big_red_9: -5262115968969035145
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

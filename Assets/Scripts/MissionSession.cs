@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-public sealed class MissionSession
+public class MissionSession
 {
     public event Action<bool> Completed = delegate { };
     public event Action<int> WaveStarted = delegate { };

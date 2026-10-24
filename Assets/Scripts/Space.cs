@@ -24,7 +24,7 @@ public class Space : MonoBehaviour
 
     private void Awake()
     {
-        Application.targetFrameRate = 48;
+        Application.targetFrameRate = 60;
         Session.Initialize(shipSelection.SelectedShip);
     }
 
@@ -57,6 +57,7 @@ public class Space : MonoBehaviour
 
     private IEnumerator PlayLevel()
     {
+        Session.StartWave(0);
         yield return startCountdown.Play();
 
         for (int waveIndex = 0; waveIndex < level.childCount; waveIndex++)

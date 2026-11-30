@@ -2393,7 +2393,7 @@ MonoBehaviour:
   final: {fileID: 8300000, guid: 1d5e45cc993a8144c82f564754feb0da, type: 3}
   victory: {fileID: 8300000, guid: 32e1ef1711afee645a2fe16e90c4a763, type: 3}
   defeat: {fileID: 8300000, guid: 3d1515a881c055c46b9ba8a8fcb67476, type: 3}
-  finalWave: 5
+  finalWave: 10
   volume: 1
   musicSourceGame: {fileID: 1342847961}
   musicSourceMenu: {fileID: 1459916338}
